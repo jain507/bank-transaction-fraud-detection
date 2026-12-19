@@ -1,0 +1,20 @@
+# Dataset
+bank_transactions_100000.csv
+
+# Archived experiments
+model_experiments_archive.ipynb
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
