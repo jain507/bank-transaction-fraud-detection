@@ -1,0 +1,8 @@
+,transaction_amount,channel,merchant_category,customer_age,account_age_months,average_transaction_amount,account_balance,transactions_last_24h,amount_last_24h,failed_transactions_24h,international_transaction,new_device_flag,new_beneficiary_flag,distance_from_home_km,high_risk_country_flag,previous_confirmed_fraud_count,transaction_hour,amount_to_average_ratio,amount_to_balance_ratio
+Normal Transaction,8372.84,ONLINE,Electronics,52,118,4141.08,61814.86,0,3237.77,1,0,0,0,1.03,0,0,13,2.0218976692070667,0.1354502784605514
+High Risk Transaction,50000.0,ONLINE,Electronics,52,118,4141.08,61814.86,0,3237.77,5,0,1,1,1.03,0,0,13,12.07414490905754,0.8088669941175957
+Missing Balance,8372.84,ONLINE,Electronics,52,118,4141.08,,0,3237.77,1,0,0,0,1.03,0,0,13,2.0218976692070667,
+Missing Merchant,8372.84,ONLINE,,52,118,4141.08,61814.86,0,3237.77,1,0,0,0,1.03,0,0,13,2.0218976692070667,0.1354502784605514
+Missing Distance,8372.84,ONLINE,Electronics,52,118,4141.08,61814.86,0,3237.77,1,0,0,0,,0,0,13,2.0218976692070667,0.1354502784605514
+Zero Balance,8372.84,ONLINE,Electronics,52,118,4141.08,0.0,0,3237.77,1,0,0,0,1.03,0,0,13,2.0218976692070667,8372.84
+Unseen Merchant,8372.84,ONLINE,Healthcare,52,118,4141.08,61814.86,0,3237.77,1,0,0,0,1.03,0,0,13,2.0218976692070667,0.1354502784605514

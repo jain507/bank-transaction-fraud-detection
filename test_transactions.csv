@@ -1,0 +1,4 @@
+transaction_amount,channel,merchant_category,customer_age,account_age_months,average_transaction_amount,account_balance,transactions_last_24h,amount_last_24h,failed_transactions_24h,international_transaction,new_device_flag,new_beneficiary_flag,distance_from_home_km,high_risk_country_flag,previous_confirmed_fraud_count,transaction_hour,amount_to_average_ratio,amount_to_balance_ratio
+8372.84,ONLINE,Electronics,52,118,4141.08,61814.86,0,3237.77,1,0,0,0,1.03,0,0,13,2.0218976692070667,0.1354502784605514
+13054.27,POS,Grocery,51,48,2826.48,41485.58,3,3817.16,0,0,0,0,6.67,0,0,17,4.6185608955308375,0.31467006125984015
+1376.92,ONLINE,Grocery,54,89,1169.35,72451.92,2,386.8,1,0,0,0,3.65,0,0,15,1.177508872450507,0.01900460332866265
